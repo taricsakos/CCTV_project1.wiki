@@ -82,12 +82,12 @@ Az _[Raspberry](https://www.raspberrypi.com/software/)_ hivatalos oldaláról le
 
 # Kódolás
 
-Vezérlő kódok lettek megírva, melyek bizonyos funkciókat irányítjanakk. Az első funkciót a _surveillance.py_ vezérli melyben kódon belül is találhatók leírások az egyes részekhez.
+Vezérlő kódok lettek megírva, melyek bizonyos funkciókat irányítanak. Az első funkciót a _surveillance.py_ vezérli melyben kódon belül is találhatók leírások az egyes részekhez.
 
 ### A tesztelő kódok
 
 Található egy _facerec_pi_test.py_ nevű fájl, melyet az arcfelismerés tesztelésére hoztunk létre, ennek a fő programban nincs beleszólása, csupán része volt az fejlesztésnek.
-A _facerec_pi_test_profiles.py_ egy másik tesztelésre szolgált, ahol a rendszer kap egy ún. **mintát** amit az algoritmus megvizsgál, később ez alapján tudja beazonosítani a személyeket. **FIGYELEM** ez nem egy okos kamera, így nem tudja felismeri az adott személyt, ha az valamilyen formában kitakarja az arcának részeit pl. sállal/maszkkal eltakart száj, napszemüveg viselet stb. Ez a kód már fontos szerepet játszik a funkció kódok működésénél. Működését tekintve abban különbözik az előbbitől, hogy itt már képes egyszerre több arcot is azonosítani, nem csak egyet-egyet vesz figyelembe.
+A _facerec_pi_test_profiles.py_ egy másik tesztelésre szolgált, ahol a rendszer kap egy ún. **mintát** amit az algoritmus megvizsgál, később ez alapján tudja beazonosítani a személyeket. **FIGYELEM** ez nem egy okos kamera, így nem tudja felismeri az adott személyt, ha az valamilyen formában kitakarja az arcának részeit pl.: sállal/maszkkal eltakart száj, napszemüveg viselet stb. Ez a kód már fontos szerepet játszik a funkció kódok működésénél. Működését tekintve abban különbözik az előbbitől, hogy itt már képes egyszerre több arcot is azonosítani, nem csak egyet-egyet vesz figyelembe.
 
 ***
 
