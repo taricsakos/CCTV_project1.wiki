@@ -76,8 +76,36 @@ Az _[Raspberry](https://www.raspberrypi.com/software/)_ hivatalos oldaláról le
 * _Windows távoli asztal kapcsolat_
 * _MobaXterm_
 * _WinSCP_
-* _Visual Studio Coda_
+* _Visual Studio Code_
+
+***
 
 # Kódolás
 
-Kódolás során 2 db pythonban vezérlő kód lett megírva, melyek az egyes funkciókat irányítják. Az első funkció kódja a _surveillance.py_ melyben kódon belül
+Vezérlő kódok lettek megírva, melyek bizonyos funkciókat irányítjanakk. Az első funkciót a _surveillance.py_ vezérli melyben kódon belül is találhatók leírások az egyes részekhez.
+
+### A tesztelő kódok
+
+Található egy _facerec_pi_test.py_ nevű fájl, melyet az arcfelismerés tesztelésére hoztunk létre, ennek a fő programban nincs beleszólása, csupán része volt az fejlesztésnek.
+A _facerec_pi_test_profiles.py_ egy másik tesztelésre szolgált, ahol a rendszer kap egy ún. **mintát** amit az algoritmus megvizsgál, később ez alapján tudja beazonosítani a személyeket. **FIGYELEM** ez nem egy okos kamera, így nem tudja felismeri az adott személyt, ha az valamilyen formában kitakarja az arcának részeit pl. sállal/maszkkal eltakart száj, napszemüveg viselet stb. Ez a kód már fontos szerepet játszik a funkció kódok működésénél.
+
+***
+
+A leírásban említett 1. funkciót ténylegesen vezérlő kódok a _camera.py_ , _main.py_ illetve a _servo.py_ . 
+### camera.py 
+Ez a kódsor a _facerec_pi_test_profiles.py_ -vel együtt működik, a már ismert arcokhoz egy keretet csatol, és a keret aljához a mintában megadott nevet csatolja. Előfordul, hogy egy már ismert archoz is az "Unknown" feliratot társítja, ilyenkor egy félrenézés majd vissza a kamerába mozdulat megoldhatja a  bugot. Sajnos az AI kissé tompa, mert teszteléskor is rengetegszer felismert minta alapján egy rossz személyt és onnantól nem volt hajlandó másként felismerni. A tényleges probléma gyökerét nem sikerült megtalálni, ez élesben is előfordulhat alkalmanként.
+
+### servo.py
+Az élő kamera kép bezárása után törli a cache-t, hogy gond nélkül lehessen újra megnyitni a host-ot.
+
+### main.py
+Végül a legfontosabb vezérlő, mely futtatáskor egy host-ot nyit, ahol a kamera képét élőben láthatjuk. A megnyitott oldalt a Pi IP címén keresztül érhetjük el, természetesen ugyan azon a hálózaton kell lennie a készülékünknek mint a Pi-nek. 
+
+***
+
+# Kész projektről készült képek
+
+![projekt1](https://gyazo.com/15d25b351bb803e62a7809e4a64ae370)
+![projekt2](https://gyazo.com/7f7c5de24bb24c92a87d8cd6538a68bf)
+![projekt3](https://gyazo.com/1451710ba92e11982d94b06a979087e6)
+![projekt4](https://gyazo.com/025bebc7a8fc420dff119c12c30a8fc3)
