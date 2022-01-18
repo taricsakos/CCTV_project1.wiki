@@ -105,7 +105,7 @@ Végül a legfontosabb vezérlő, mely futtatáskor egy host-ot nyit, ahol a kam
 
 # Kész projektről készült képek
 
-![projekt1](https://gyazo.com/15d25b351bb803e62a7809e4a64ae370)
-![projekt2](https://gyazo.com/7f7c5de24bb24c92a87d8cd6538a68bf)
-![projekt3](https://gyazo.com/1451710ba92e11982d94b06a979087e6)
-![projekt4](https://gyazo.com/025bebc7a8fc420dff119c12c30a8fc3)
+[projekt1](https://gyazo.com/15d25b351bb803e62a7809e4a64ae370)
+[projekt2](https://gyazo.com/7f7c5de24bb24c92a87d8cd6538a68bf)
+[projekt3](https://gyazo.com/1451710ba92e11982d94b06a979087e6)
+[projekt4](https://gyazo.com/025bebc7a8fc420dff119c12c30a8fc3)
