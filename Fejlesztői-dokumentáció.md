@@ -2,7 +2,7 @@
 
 ## Projektünk egy otthoni biztonsági kamerát mutat be, melyet kétféle módban lehet használni: 
 
-1. Egy arcfelismerésre alkalmas biztonsági kamera, melyet célszerű a hát bejáratán kívülre felszerelni, ezzel megtekinthető, hogy csengetéskor / kopogtatáskor egy általunk ismert, vagy nem ismert személy tartózkodik épp az ajtó előtt.
+1. Egy arcfelismerésre alkalmas biztonsági kamera, melyet célszerű a ház bejáratán kívülre felszerelni, ezzel megtekinthető, hogy csengetéskor / kopogtatáskor egy általunk ismert, vagy nem ismert személy tartózkodik épp az ajtó előtt.
 2. Mozgásérzékelővel ellátott biztonsági mód, mely mozgás érzékelésekor elindítja a kamerát és felveszi a mozgás pillanatától számított 20 másodpercet, melyet aztán a megadott email címre el is küld.
 
 ***
