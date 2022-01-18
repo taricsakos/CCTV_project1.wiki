@@ -87,13 +87,13 @@ Vezérlő kódok lettek megírva, melyek bizonyos funkciókat irányítjanakk. A
 ### A tesztelő kódok
 
 Található egy _facerec_pi_test.py_ nevű fájl, melyet az arcfelismerés tesztelésére hoztunk létre, ennek a fő programban nincs beleszólása, csupán része volt az fejlesztésnek.
-A _facerec_pi_test_profiles.py_ egy másik tesztelésre szolgált, ahol a rendszer kap egy ún. **mintát** amit az algoritmus megvizsgál, később ez alapján tudja beazonosítani a személyeket. **FIGYELEM** ez nem egy okos kamera, így nem tudja felismeri az adott személyt, ha az valamilyen formában kitakarja az arcának részeit pl. sállal/maszkkal eltakart száj, napszemüveg viselet stb. Ez a kód már fontos szerepet játszik a funkció kódok működésénél.
+A _facerec_pi_test_profiles.py_ egy másik tesztelésre szolgált, ahol a rendszer kap egy ún. **mintát** amit az algoritmus megvizsgál, később ez alapján tudja beazonosítani a személyeket. **FIGYELEM** ez nem egy okos kamera, így nem tudja felismeri az adott személyt, ha az valamilyen formában kitakarja az arcának részeit pl. sállal/maszkkal eltakart száj, napszemüveg viselet stb. Ez a kód már fontos szerepet játszik a funkció kódok működésénél. Működését tekintve abban különbözik az előbbitől, hogy itt már képes egyszerre több arcot is azonosítani, nem csak egyet-egyet vesz figyelembe.
 
 ***
 
 A leírásban említett 1. funkciót ténylegesen vezérlő kódok a _camera.py_ , _main.py_ illetve a _servo.py_ . 
 ### camera.py 
-Ez a kódsor a _facerec_pi_test_profiles.py_ -vel együtt működik, a már ismert arcokhoz egy keretet csatol, és a keret aljához a mintában megadott nevet csatolja. Előfordul, hogy egy már ismert archoz is az "Unknown" feliratot társítja, ilyenkor egy félrenézés majd vissza a kamerába mozdulat megoldhatja a  bugot. Sajnos az AI kissé tompa, mert teszteléskor is rengetegszer felismert minta alapján egy rossz személyt és onnantól nem volt hajlandó másként felismerni. A tényleges probléma gyökerét nem sikerült megtalálni, ez élesben is előfordulhat alkalmanként.
+Ez a kódsor a _facerec_pi_test_profiles.py_ -vel együtt működik, a már ismert arcokhoz egy keretet csatol, és a keret aljához a mintában megadott nevet csatolja. Előfordul, hogy egy már ismert archoz is az "Unknown" feliratot társítja, ilyenkor egy félrenézés majd vissza a kamerába mozdulat megoldhatja a  bugot. Sajnos az AI kissé tompa, mert teszteléskor is rengetegszer felismert minta alapján egy rossz személyt és onnantól nem volt hajlandó másként felismerni. A tényleges probléma gyökerét nem sikerült megtalálni, ez élesben is előfordulhat alkalmanként. 
 
 ### servo.py
 Ez vezérelné a végül meg nem valósított forgómotort, a kamerát lehet fogatni vele jobbra-balra illetve centralizálni, ha szeretnénk a kamerát alap szögbe állítani.
