@@ -96,10 +96,10 @@ A leírásban említett 1. funkciót ténylegesen vezérlő kódok a _camera.py_
 Ez a kódsor a _facerec_pi_test_profiles.py_ -vel együtt működik, a már ismert arcokhoz egy keretet csatol, és a keret aljához a mintában megadott nevet csatolja. Előfordul, hogy egy már ismert archoz is az "Unknown" feliratot társítja, ilyenkor egy félrenézés majd vissza a kamerába mozdulat megoldhatja a  bugot. Sajnos az AI kissé tompa, mert teszteléskor is rengetegszer felismert minta alapján egy rossz személyt és onnantól nem volt hajlandó másként felismerni. A tényleges probléma gyökerét nem sikerült megtalálni, ez élesben is előfordulhat alkalmanként.
 
 ### servo.py
-Az élő kamera kép bezárása után törli a cache-t, hogy gond nélkül lehessen újra megnyitni a host-ot.
+Ez vezérelné a végül meg nem valósított forgómotort, a kamerát lehet fogatni vele jobbra-balra illetve centralizálni, ha szeretnénk a kamerát alap szögbe állítani.
 
 ### main.py
-Végül a legfontosabb vezérlő, mely futtatáskor egy host-ot nyit, ahol a kamera képét élőben láthatjuk. A megnyitott oldalt a Pi IP címén keresztül érhetjük el, természetesen ugyan azon a hálózaton kell lennie a készülékünknek mint a Pi-nek. 
+Végül a legfontosabb vezérlő, mely futtatáskor egy élő streamet nyit Flask segítségével, ahol a kamera képét élőben láthatjuk. A megnyitott oldalt a Pi IP címén keresztül érhetjük el, természetesen ugyan azon a hálózaton kell lennie a készülékünknek mint a Pi-nek (Pi IP cím + :5000). 
 
 ***
 
