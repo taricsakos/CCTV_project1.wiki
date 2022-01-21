@@ -24,7 +24,7 @@ Tervezéskor a legégetőbb kérdés a kamera házának felépítése volt, ugya
 
 ## Áramköri rajz
 
-![Áramkör](https://gyazo.com/51e9c578a88e5ccf914ccaf7147d10b6)
+![Áramkör](https://github.com/taricsakos/CCTV_project1/blob/main/images/aramkor.PNG)
 
 Mind a PIR szenzor mind a Pi rendelkezik egy-egy DC power (piros) és Ground (fekete) pin-el amik az ábrán látható módon lettek bekötve. Továbbá a PIR-nek a szenzorát vezérlő kábel (narancssárga) a Pi-nek egy gpio pin-jével lett összekötve. A kamera a Pi egyedi kamera port-jába lett bekötve.
 
@@ -32,7 +32,7 @@ Mind a PIR szenzor mind a Pi rendelkezik egy-egy DC power (piros) és Ground (fe
 
 ### Mozgásérzékelés
 
-![Mozgásérzékelő biztonsági felvétellel](https://gyazo.com/49fde7c02228ef249d2fafeef5b06a5f)
+![Mozgásérzékelő biztonsági felvétellel](https://github.com/taricsakos/CCTV_project1/blob/main/images/chart_1.PNG)
 
 A mozgásérzékelő folyamatábrájában látható a működés, és a parancsok végrehajtási sorrendje. A szenzor elsőként a mozgást keresi a kamera látószögében, ha érzékelte a mozgást a kamera felvétel funkcióját beindítja, ami egy megadott időtartamú felvételt készít amin ezután formátumkonverziót hajt végre és elküldi email-ben a kész anyagot, és végül ezt a felvételt törli a Pi memóriájából, hogy ne foglaljon helyet a full hd (1920 x 1080) mérete miatt.
 
@@ -41,7 +41,7 @@ A mozgásérzékelő folyamatábrájában látható a működés, és a parancso
 
 ### Élő felvétel képe és a kamera mozgatása
 
-![Élő felvétel és forgómotor irányítás](https://gyazo.com/aec6a21ab504a2b2ea8e8a96bc0650b6)
+![Élő felvétel és forgómotor irányítás](https://github.com/taricsakos/CCTV_project1/blob/main/images/chart_2.PNG)
 
 A kamera képe a program futásakor egy Flask-server segítségével a megadott porton elérhetővé válik. Az oldal megnyitásakor elérhetővé válnak a forgómotort vezérlő gombok a képernyő alján, melyek lenyomásakor a kamera megadott fokot fordul adott irányba. A képernyő bal alsó sarkában van egy ki/be kapcsoló gomb is.
 A kamera ezen felül végig figyel és keresi az arcokat. Ha talál egyet, akkor scanneli és ezután 2 lehetséges kimenet van. Az első, hogy az arcot már korábbról ismerte / előre be volt táplálva a rendszerbe és ekkor az illető nevét is kiírja, a másik lehetőség, hogy a személy ismeretlen a számára, ilyenkor az illető neve helyett az "Unknown" felirat jelenik meg a képernyőn.
@@ -134,7 +134,7 @@ Végül a legfontosabb vezérlő, mely futtatáskor egy élő streamet nyit Flas
 
 # Kész projektről készült képek
 
-![projekt1](https://gyazo.com/15d25b351bb803e62a7809e4a64ae370)
-![projekt2](https://gyazo.com/7f7c5de24bb24c92a87d8cd6538a68bf)
-![projekt3](https://gyazo.com/1451710ba92e11982d94b06a979087e6)
-![projekt4](https://gyazo.com/025bebc7a8fc420dff119c12c30a8fc3)
+![projekt1](https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_1.PNG)
+![projekt2](https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_2.PNG)
+![projekt3](https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_3.PNG)
+![projekt4](https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_4.PNG)
