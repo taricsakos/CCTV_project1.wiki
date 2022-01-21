@@ -92,7 +92,7 @@ Tekintettel arra, hogy milyen kis rendszerről van szó, a Pi 4-es verzió már 
 
 A mozgásérzékelő szenzort továbbá kalibrálni kellett a tetején található 2 db kalibráló csavarral, az egyik a triggerelésért felel, vagyis, hogy milyen gyorsan történjen meg az érzékelést követő parancsok futása, ez az alap beállításon van, azaz LOW, vagyis azonnali. A másik pedig az érzékenységért felel, hogy a szenzor mekkora mozgástól érzékeljen, ezen módosítani kellett középértékhez, mert túlságosan is érzékelt minden apró mozdulatot (még akár a függöny mozgását is a szobában, amit a szél megmozdított). Ezek a csavarok az alábbi ábrán láthatók:
 
-![Érzékenység és trigger időzítés](https://gyazo.com/0f99e1a0e0d640432aad0ee1233c535d)
+![Érzékenység és trigger időzítés](https://github.com/taricsakos/CCTV_project1/blob/main/images/PIR.PNG)
 
 ***
 
