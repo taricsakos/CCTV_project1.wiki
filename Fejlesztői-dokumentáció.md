@@ -51,7 +51,8 @@ A kamera ezen felül végig figyel és keresi az arcokat. Ha talál egyet, akkor
 
 # Felmerülő problémák
 
-Sajnos az eredeti elképzelést nem sikerült 100%-ban megvalósítani, ugyanis az ötlet az volt, hogy a kamera 1. funkciójában kap még egy extra motort a ház aljára, melyet majd egy okos eszközről / laptopról / egyéb kijelzőkről lehetett volna forgatni jobb-bal irányba (bár ez nem lett végül megvalósítva, a nyomát lehet látni a gombok formájában, mikor az élő kép oldalán vagyunk). Tekintettel, hogy a tervezés pillanatában nagy hiány volt a félvezetőkből, néhány alkatrészre többet kellett várni a megérkezésre, valamint anyagilag is próbáltunk egy bizonyos határt nem átlépni, ugyanis némely alkatrész horribilis árakon szerezhető csak be.
+Sajnos az eredeti elképzelést nem sikerült 100%-ban megvalósítani, ugyanis az ötlet az volt, hogy a kamera 1. funkciójában kap még egy extra motort a ház aljára, melyet majd egy okos eszközről / laptopról / egyéb kijelzőkről lehetett volna forgatni jobb-bal irányba. Tekintettel, hogy a tervezés pillanatában nagy hiány volt a félvezetőkből, néhány alkatrészre többet kellett várni a megérkezésre, valamint anyagilag is próbáltunk egy bizonyos határt nem átlépni, ugyanis némely alkatrész horribilis árakon szerezhető csak be.
+Legsajnálatosabb probléma, hogy a Pi folyamatos melegedése és hűtésének nem megoldhatósága a hát kialakítása miatt a forgómotor nem került implementálásra, így sajnos fizikailag nem tudtuk megvalósítani, de a kódolást meghagytuk a látszat kedvéért. Ennek nyomait majd egy későbbi pontban láthatjuk.
 
 ***
 
