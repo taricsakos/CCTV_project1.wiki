@@ -30,7 +30,7 @@ Mind a PIR szenzor mind a Pi rendelkezik egy-egy DC power (piros) és Ground (fe
 
 ## A projekt működése folyamatábrával
 
-# Mozgásérzékelés
+### Mozgásérzékelés
 
 ![Mozgásérzékelő biztonsági felvétellel](https://gyazo.com/49fde7c02228ef249d2fafeef5b06a5f)
 
@@ -39,7 +39,7 @@ A mozgásérzékelő folyamatábrájában látható a működés, és a parancso
 
 ***
 
-# Élő felvétel képe és a kamera mozgatása
+### Élő felvétel képe és a kamera mozgatása
 
 ![Élő felvétel és forgómotor irányítás](https://gyazo.com/aec6a21ab504a2b2ea8e8a96bc0650b6)
 
