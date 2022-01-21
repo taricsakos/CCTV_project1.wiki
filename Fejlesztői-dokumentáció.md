@@ -22,6 +22,12 @@
 
 Tervezéskor a legégetőbb kérdés a kamera házának felépítése volt, ugyanis nem volt hűtőborda, sem ventilátor a készletben, viszont szükség volt a kábel menedzselések miatt a belső helyre, így egy régi telefon dobozból készült el, mely be lett tekerve fa hatású szalaggal. A szellőzés oly módon lett megoldva, hogy lyukakat fúrtunk a "ház" tetejére amin keresztül beáramlik a levegő. A kamera és mozgásérzékelő szenzor is, valamint a többi szükséges port is megkapták a saját bemetszésüket a ház oldalába.
 
+## Áramköri rajz
+
+![Áramkör](https://gyazo.com/51e9c578a88e5ccf914ccaf7147d10b6)
+
+Mind a PIR szenzor mind a Pi rendelkezik egy-egy DC power (piros) és Ground (fekete) pin-el amik az ábrán látható módon lettek bekötve. Továbbá a PIR-nek a szenzorát vezérlő kábel (narancssárga) a Pi-nek egy gpio pin-jével lett összekötve. A kamera a Pi egyedi kamera port-jába lett bekötve.
+
 
 ***
 
