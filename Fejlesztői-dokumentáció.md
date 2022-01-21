@@ -135,7 +135,7 @@ Végül a legfontosabb vezérlő, mely futtatáskor egy élő streamet nyit Flas
 # Kész projektről készült képek
 
 
-<kbd>![projekt1](https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_1.PNG width="200")</kbd>
-<kbd>![projekt2](https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_2.PNG width="200")</kbd>
-<kbd>![projekt3](https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_3.PNG width="200")</kbd>
-<kbd>![projelt4](https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_4.PNG width="200")</kbd>
+<img src="https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_1.PNG" width="200"/>
+<img src="https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_2.PNG" width="200"/>
+<img src="https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_3.PNG" width="200"/>
+<img src="https://github.com/taricsakos/CCTV_project1/blob/main/images/projekt_4.PNG" width="200"/>
